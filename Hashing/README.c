@@ -78,5 +78,5 @@ Time Complexity
 Insertion: O(1) average case.
  Insertion: O(n) worst case.
 
-  Space Complexity
+ Space Complexity
  O(SIZE + n) for the hash table and linked list nodes.
